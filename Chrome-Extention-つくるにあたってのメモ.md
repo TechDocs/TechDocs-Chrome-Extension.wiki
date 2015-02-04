@@ -1,0 +1,3 @@
+- icon.png サイズは、19px角か、38px角
+- サイトマッチングを正規表現などでローカルでできそうなので、ローカルに何かしらのDBを構築して見ているサイトのマッチングを行う。
+- ローカルDBにsqliteは使えない。webDBかIndexed Database APIが良さそう。Indexed Database APIのほうが今後の流れ？
